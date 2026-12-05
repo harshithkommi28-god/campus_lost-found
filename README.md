@@ -1,3 +1,4 @@
+
 # CampusFind — Campus Lost and Found Portal
 
 A full-stack student project built with HTML5, CSS3, JavaScript, Node.js, Express, MongoDB and Mongoose.
@@ -118,3 +119,6 @@ Deploy the Node app on an instructor-approved host and use MongoDB Atlas for per
 - The UI does not include email notifications. The extra feature implemented here is duplicate/similar-item alerts.
 - Adapt names, colors, screenshots, deployment provider and report layout to your actual Sai University submission requirements.
 - Understand the code, run every test yourself, and disclose AI assistance according to your university's rules.
+=======
+# campus_lost-found
+
